@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1729 Online Tuition - S. ANBAZHAKAN</title>
+  <meta name="description" content="Online tuition for State Board, CBSE, ICSE students by S. ANBAZHAKAN M.Sc, M.Phil, B.Ed Mathematics.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { margin:0; font-family:'Poppins',sans-serif; background:linear-gradient(135deg,#4facfe,#00f2fe); color:#fff; text-align:center; padding-bottom:40px;}
+    header{background:rgba(0,0,0,0.5);padding:25px 10px;border-bottom:3px solid #fff;box-shadow:0 0 10px rgba(255,255,255,0.3);}
+    h1{font-size:34px;color:#ffeb3b;text-shadow:2px 2px 5px #000;}
+    h2{color:#ffe066;font-size:22px;margin-bottom:10px;}
+    p{font-size:16px;line-height:1.6;}
+    section{background:rgba(255,255,255,0.1);border-radius:15px;margin:25px auto;padding:25px;width:90%;max-width:700px;box-shadow:0 0 15px rgba(0,0,0,0.3);}
+    .button{background:#ffeb3b;color:black;text-decoration:none;padding:10px 25px;border-radius:10px;font-weight:bold;display:inline-block;margin-top:10px;}
+    iframe{width:100%;max-width:600px;height:315px;border-radius:15px;border:none;}
+    footer{margin-top:40px;font-size:14px;color:#eee;}
+    #quote-box{font-size:18px;font-style:italic;margin-top:20px;transition:opacity 1s ease;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📘 1729 Online Tuition</h1>
+    <p><b>S. ANBAZHAKAN</b> M.Sc, M.Phil, B.Ed (Mathematics)</p>
+    <p>State Board | CBSE | ICSE | Classes 6–10</p>
+  </header>
+
+  <section>
+    <h2>About Us</h2>
+    <p>Welcome to <b>1729 Online Tuition</b> — learning made fun and effective! Clear explanations, interactive sessions, and continuous support for all students.</p>
+  </section>
+
+  <section>
+    <h2>Subjects Offered</h2>
+    <p>Mathematics | Science | English | Social Studies</p>
+  </section>
+
+  <section>
+    <h2>Class Schedule</h2>
+    <p>🕕 Monday to Friday: 6:00 PM – 8:00 PM</p>
+    <p>📅 Saturday: Doubt Sessions & Weekly Tests</p>
+  </section>
+
+  <section>
+    <h2>Confidential Message to Parents</h2>
+    <p>Every child is unique. Progress reports are shared privately. Together, we build confidence and academic excellence.</p>
+  </section>
+
+  <section>
+    <h2>🎯 Motivational Corner</h2>
+    <p id="quote-box">"The future belongs to those who believe in the beauty of their dreams."</p>
+  </section>
+
+  <section>
+    <h2>🎥 Latest Video</h2>
+    <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID" allowfullscreen></iframe>
+  </section>
+
+  <section>
+    <h2>📞 Contact Us</h2>
+    <p><b>WhatsApp:</b> 99520 91653</p>
+    <p><b>Email:</b> anbuss001@gmail.com</p>
+    <a href="https://wa.me/919952091653" class="button">💬 Chat on WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>© 2025 1729 Online Tuition | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const quotes = [
+      "Mathematics is not about numbers, it's about understanding.",
+      "Believe you can and you’re halfway there.",
+      "The expert in anything was once a beginner.",
+      "Success doesn’t come from what you do occasionally, it comes from what you do consistently.",
+      "Mistakes are proof that you are trying.",
+      "Education is the most powerful weapon you can use to change the world.",
+      "Don’t let yesterday take up too much of today.",
+      "Push yourself, because no one else is going to do it for you."
+    ];
+
+    let index=0;
+    const quoteBox=document.getElementById('quote-box');
+    setInterval(()=>{
+      quoteBox.style.opacity=0;
+      setTimeout(()=>{
+        quoteBox.textContent=`"${quotes[index]}"`;
+        quoteBox.style.opacity=1;
+        index=(index+1)%quotes.length;
+      },1000);
+    },5000);
+  </script>
+</body>
+</html><h3>Question 1: 2 + 2 = ?</h3>
+<input type="radio" name="q1" value="3"> 3<br>
+<input type="radio" name="q1" value="4"> 4<br>
+<input type="radio" name="q1" value="5"> 5<br>
+
+<h3>Question 2: The sun rises in the west. True or False?</h3>
+<input type="radio" name="q2" value="True"> True<br>
+<input type="radio" name="q2" value="False"> False<br>
+
+<button onclick="checkAnswers()">Submit</button>
+
+<script>
+function checkAnswers(){
+  let score=0;
+  if(document.querySelector('input[name="q1"]:checked')?.value=="4") score++;
+  if(document.querySelector('input[name="q2"]:checked')?.value=="False") score++;
+  alert("Your score: "+score+"/2");
+}
+</script>
